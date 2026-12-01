@@ -107,16 +107,16 @@ const PAK_IGNITERS_CONTENT = {
       eyebrow: "PAK IGNITERS ECOSYSTEM",
       title: "Learn. Create. Earn. Lead.",
       descHtml: "Founded by <strong>Mirza Usman Ghani</strong>, PAK IGNITERS unites 6 specialized departments — Digital Marketing, Commerce, Web Studio, Academy, Leadership, and Business Solutions — helping learners master real-world skills and businesses scale globally.",
-      card1Title: "6 Specialized Divisions",
+      card1Title: "6 Specialized Departments",
       card1Desc: "From training to enterprise delivery",
       card2Title: "Direct WhatsApp",
       ctaPrograms: "Explore Programs &rarr;",
       ctaContact: "Contact Admissions"
     },
     divisions: {
-      title: "Our Six Specialized Divisions",
-      subtitle: "Every division operates with dedicated specialists while remaining united under the PAK IGNITERS master brand standards.",
-      allTab: "All Divisions",
+      title: "Our Six Specialized Departments",
+      subtitle: "Every department operates with dedicated specialists while remaining united under the PAK IGNITERS master brand standards.",
+      allTab: "All Departments",
       items: [
         {
           id: "digital",
@@ -223,7 +223,7 @@ const PAK_IGNITERS_CONTENT = {
         {
           name: "Mirza Usman Ghani",
           title: "Chief Executive Officer & Founder",
-          scope: "Master brand strategy, organizational governance, high-value institutional partnerships, and executive vision across all 6 divisions.",
+          scope: "Master brand strategy, organizational governance, high-value institutional partnerships, and executive vision across all 6 departments.",
           badge: "Executive Leadership"
         },
         {
@@ -286,7 +286,7 @@ const PAK_IGNITERS_CONTENT = {
       sendBtn: "Send"
     },
     footer: {
-      aboutText: "A multi-division platform for learning, creating and business growth.",
+      aboutText: "A multi-department platform for learning, creating and business growth.",
       quickLinksHeading: "Quick Links",
       divisionsHeading: "Our Departments",
       programsHeading: "Explore Programs",
@@ -581,7 +581,7 @@ const PAK_IGNITERS_CONTENT = {
       sendBtn: "بھیجیں"
     },
     footer: {
-      aboutText: "سیکھنے، تخلیق کرنے اور کاروباری ترقی کا ایک جامع ملٹی ڈویژن پلیٹ فارم۔",
+      aboutText: "سیکھنے، تخلیق کرنے اور کاروباری ترقی کا ایک جامع ملٹی ڈیپارٹمنٹ پلیٹ فارم۔",
       quickLinksHeading: "اہم لنکس",
       divisionsHeading: "ہمارے شعبہ جات",
       programsHeading: "پروگرامز دیکھیں",

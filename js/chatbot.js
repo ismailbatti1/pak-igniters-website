@@ -3,7 +3,7 @@
  * Module Lead: Ismail (AI, Creative & UI/UX Development Lead)
  * Features:
  *  - Multilingual query handling (English & Urdu context)
- *  - Built-in Knowledge Base for all 6 Divisions & Team Roles
+ *  - Built-in Knowledge Base for all 6 departments & Team Roles
  *  - Decoupled API architecture (Ready for Google Gemini / Serverless integration)
  */
 
@@ -21,7 +21,7 @@
   const KNOWLEDGE_BASE = [
     {
       keywords: ["division", "divisions", "six", "6", "pillars", "شعبہ", "شعبہ جات", "چھ"],
-      en: "PAK IGNITERS operates 6 official divisions:\n1. Pak Igniters Digital (SEO & Growth)\n2. Pak Igniters Commerce (WooCommerce & Stores)\n3. Pak Igniters Web Studio (Custom Modern Web)\n4. Pak Igniters Academy (Practical Tech Training)\n5. Pak Igniters Leadership (Youth & Public Speaking)\n6. Pak Igniters Business Solutions (Automation & Consulting). Which division would you like to explore?",
+      en: "PAK IGNITERS operates 6 official departments:\n1. Pak Igniters Digital (SEO & Growth)\n2. Pak Igniters Commerce (WooCommerce & Stores)\n3. Pak Igniters Web Studio (Custom Modern Web)\n4. Pak Igniters Academy (Practical Tech Training)\n5. Pak Igniters Leadership (Youth & Public Speaking)\n6. Pak Igniters Business Solutions (Automation & Consulting). Which department would you like to explore?",
       ur: "پاک اگنائٹرز کے ۶ باضابطہ شعبہ جات ہیں:\n۱. پاک اگنائٹرز ڈیجیٹل (مارکیٹنگ اور ایس ای او)\n۲. پاک اگنائٹرز کامرس (وو کامرس اور ای کامرس)\n۳. پاک اگنائٹرز ویب اسٹوڈیو (جدید ویب ڈویلپمنٹ)\n۴. پاک اگنائٹرز اکیڈمی (عملی ٹریننگ)\n۵. پاک اگنائٹرز لیڈرشپ (قیادت اور پبلک اسپیکنگ)\n۶. پاک اگنائٹرز بزنس سلوشنز (مشاورت اور خودکاری)۔ آپ کس شعبے کے بارے میں جاننا چاہتے ہیں؟"
     },
     {
@@ -179,7 +179,7 @@
     if (currentLang === "ur") {
       return "آپ کے سوال کا شکریہ! پاک اگنائٹرز کی ٹیم ہر قسم کی رہنمائی کے لیے حاضر ہے۔ آپ ہمارے ۶ شعبہ جات دیکھ سکتے ہیں یا نیچے رابطہ فارم کے ذریعے براہ راست پیغام بھیج سکتے ہیں۔";
     } else {
-      return "Thank you for reaching out! PAK IGNITERS is here to unlock your potential. Feel free to ask about any of our 6 divisions, or submit your query in the contact form below to connect with Ismail, Wardah, or Farwa.";
+      return "Thank you for reaching out! PAK IGNITERS is here to unlock your potential. Feel free to ask about any of our 6 departments, or submit your query in the contact form below to connect with Ismail, Wardah, or Farwa.";
     }
   }
 

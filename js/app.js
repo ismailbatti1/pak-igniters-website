@@ -34,7 +34,7 @@
    * Applies all edited texts, images, and buttons to the live website instantly!
    */
   function syncCmsContent() {
-  const CURRENT_BUILD_VERSION = "2026.12.01.v5";
+  const CURRENT_BUILD_VERSION = "2026.12.01.v6";
   if (localStorage.getItem("pak_igniters_build_ver") !== CURRENT_BUILD_VERSION) {
     localStorage.removeItem("pak_igniters_published_snapshot_html");
     localStorage.removeItem("pak_igniters_nav_menu_html");
@@ -437,7 +437,7 @@
               ${getDivisionIcon(item.id)}
             </div>
           </div>
-          <span class="division-master-label" style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: ${item.color || '#0FA3E0'}; display: block; margin-bottom: 0.35rem;">A PAK IGNITERS DIVISION</span>
+          <span class="division-master-label" style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: ${item.color || '#0FA3E0'}; display: block; margin-bottom: 0.35rem;">${state.currentLang === "ur" ? "پاک اگنائٹرز کا باضابطہ شعبہ" : "A PAK IGNITERS DEPARTMENT"}</span>
           <h3 class="division-title">${item.name}</h3>
           <p class="division-desc">${item.description}</p>
           <ul class="division-features">
