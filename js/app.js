@@ -34,7 +34,7 @@
    * Applies all edited texts, images, and buttons to the live website instantly!
    */
   function syncCmsContent() {
-  const CURRENT_BUILD_VERSION = "2026.12.01.v4";
+  const CURRENT_BUILD_VERSION = "2026.12.01.v5";
   if (localStorage.getItem("pak_igniters_build_ver") !== CURRENT_BUILD_VERSION) {
     localStorage.removeItem("pak_igniters_published_snapshot_html");
     localStorage.removeItem("pak_igniters_nav_menu_html");
@@ -370,6 +370,16 @@
         }
       }
     });
+
+    // Update chatbot suggestion chips
+    const suggestionChips = document.querySelectorAll("#chatSuggestions .suggestion-chip");
+    if (dict.chatbot && Array.isArray(dict.chatbot.suggestions) && suggestionChips.length > 0) {
+      suggestionChips.forEach((chip, idx) => {
+        if (dict.chatbot.suggestions[idx]) {
+          chip.textContent = dict.chatbot.suggestions[idx];
+        }
+      });
+    }
 
     // Render Division Cards
     renderDivisions();

@@ -111,7 +111,7 @@ a {
    ========================================================================== */
 html[dir="rtl"] {
   font-family: var(--font-ur);
-  line-height: 2.1;
+  line-height: 2.05;
   text-align: right;
 }
 
@@ -120,9 +120,52 @@ html[dir="rtl"] .ltr-only {
   text-align: left;
 }
 
+html[dir="rtl"] .brand-name,
+html[dir="rtl"] .brand-tagline {
+  letter-spacing: 0;
+}
+
+html[dir="rtl"] .hero-banner {
+  background-image:
+    linear-gradient(270deg, #FFFFFF 0%, #FFFFFF 36%, rgba(255, 255, 255, 0.92) 48%, rgba(255, 255, 255, 0.35) 64%, rgba(255, 255, 255, 0) 80%),
+    url('../assets/images/hero-pakistan.jpg');
+  background-position: left center;
+}
+
+html[dir="rtl"] .hero-title-main,
 html[dir="rtl"] .hero-headline {
   line-height: 1.45;
   font-weight: 700;
+}
+
+html[dir="rtl"] .nav-dropdown {
+  left: auto;
+  right: 0;
+}
+
+html[dir="rtl"] .pillar-item + .pillar-item {
+  border-left: none;
+  border-right: 1px solid #EBF1F6;
+}
+
+html[dir="rtl"] .dept-card-arrow {
+  right: auto;
+  left: 12px;
+}
+
+html[dir="rtl"] .impact-left {
+  border-right: none;
+  border-left: 4px solid #F2B544;
+}
+
+html[dir="rtl"] .footer-skyline {
+  right: auto;
+  left: 0;
+}
+
+html[dir="rtl"] .footer-bottom {
+  padding-right: 0;
+  padding-left: 165px;
 }
 
 html[dir="rtl"] .chat-btn-container {
