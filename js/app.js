@@ -34,7 +34,7 @@
    * Applies all edited texts, images, and buttons to the live website instantly!
    */
   function syncCmsContent() {
-  const CURRENT_BUILD_VERSION = "2026.11.12.v3";
+  const CURRENT_BUILD_VERSION = "2026.12.01.v4";
   if (localStorage.getItem("pak_igniters_build_ver") !== CURRENT_BUILD_VERSION) {
     localStorage.removeItem("pak_igniters_published_snapshot_html");
     localStorage.removeItem("pak_igniters_nav_menu_html");
@@ -248,14 +248,9 @@
         if (!btn) return;
         enquiryTabs.querySelectorAll("button").forEach(b => {
           b.classList.remove("active");
-          b.style.background = "rgba(255,255,255,0.08)";
-          b.style.color = "#FFFFFF";
-          b.style.borderColor = "rgba(255,255,255,0.15)";
+          b.removeAttribute("style");
         });
         btn.classList.add("active");
-        btn.style.background = "#20BCEB";
-        btn.style.color = "#101D35";
-        btn.style.borderColor = "#20BCEB";
         
         const type = btn.getAttribute("data-enquiry");
         const hiddenField = document.getElementById("formEnquiryType") || document.getElementById("enquiryTypeInput");
@@ -275,6 +270,55 @@
           if (subjectField) subjectField.value = "New General Contact Inquiry - PAK IGNITERS";
           if (serviceSelect) serviceSelect.value = "Other Corporate Inquiry";
         }
+      });
+    }
+
+    // Subscribe for Updates Form
+    const subscribeForm = document.getElementById("subscribeForm");
+    if (subscribeForm) {
+      subscribeForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const emailInput = document.getElementById("subscribeEmail");
+        const statusEl = document.getElementById("subscribeStatus");
+        const email = emailInput ? emailInput.value.trim() : "";
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          if (statusEl) {
+            statusEl.style.display = "block";
+            statusEl.style.color = "#DC2626";
+            statusEl.textContent = "Please enter a valid email address.";
+          }
+          return;
+        }
+        try {
+          const subs = JSON.parse(localStorage.getItem("pak_igniters_subscribers") || "[]");
+          if (!subs.includes(email)) subs.push(email);
+          localStorage.setItem("pak_igniters_subscribers", JSON.stringify(subs));
+        } catch (err) {}
+        fetch("https://formsubmit.co/ajax/info.pakigniters@gmail.com", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({ _subject: "New Newsletter Subscriber - PAK IGNITERS", email })
+        }).catch(() => {});
+        if (statusEl) {
+          statusEl.style.display = "block";
+          statusEl.style.color = "#15803D";
+          statusEl.textContent = "Subscribed! You'll receive our latest programs and updates.";
+        }
+        subscribeForm.reset();
+      });
+    }
+
+    // Watch Introduction Modal
+    const watchIntroBtn = document.getElementById("watchIntroBtn");
+    const introModal = document.getElementById("introModal");
+    const introModalClose = document.getElementById("introModalClose");
+    if (watchIntroBtn && introModal) {
+      watchIntroBtn.addEventListener("click", () => introModal.classList.add("open"));
+      if (introModalClose) {
+        introModalClose.addEventListener("click", () => introModal.classList.remove("open"));
+      }
+      introModal.addEventListener("click", (e) => {
+        if (e.target === introModal) introModal.classList.remove("open");
       });
     }
 
@@ -361,6 +405,9 @@
     filtered.forEach(item => {
       const card = document.createElement("div");
       card.className = "division-card";
+      card.id = item.id;
+      const cleanBadge = (item.badge || "").replace(/^#[0-9A-Fa-f]{3,8}\s*•\s*/, "");
+      const cleanLead = (item.leadRole || "").replace(/^Department Lead:\s*/i, "");
 
       const featuresHtml = item.features
         .map(feat => `
@@ -375,12 +422,12 @@
       card.innerHTML = `
         <div class="division-card-top">
           <div class="division-badge-row">
-            <span class="division-pill" style="border-left: 3px solid ${item.color || '#20BCEB'};">${item.badge}</span>
-            <div class="division-icon-box" style="color: ${item.color || '#20BCEB'};">
+            <span class="division-pill" style="border-left: 3px solid ${item.color || '#0FA3E0'};">${cleanBadge}</span>
+            <div class="division-icon-box" style="color: ${item.color || '#0FA3E0'};">
               ${getDivisionIcon(item.id)}
             </div>
           </div>
-          <span class="division-master-label" style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: ${item.color || '#20BCEB'}; display: block; margin-bottom: 0.35rem;">A PAK IGNITERS DIVISION</span>
+          <span class="division-master-label" style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: ${item.color || '#0FA3E0'}; display: block; margin-bottom: 0.35rem;">A PAK IGNITERS DIVISION</span>
           <h3 class="division-title">${item.name}</h3>
           <p class="division-desc">${item.description}</p>
           <ul class="division-features">
@@ -389,9 +436,9 @@
         </div>
         <div class="division-card-bottom">
           <span class="division-lead-tag">
-            <strong>${state.currentLang === "ur" ? "شعبہ کے نگران:" : "Department Lead:"}</strong> ${item.leadRole}
+            <strong>${state.currentLang === "ur" ? "شعبہ کے نگران:" : "Department Lead:"}</strong> ${cleanLead}
           </span>
-          <a href="#contact" class="btn btn-secondary" style="padding: 0.35rem 0.85rem; font-size: 0.8rem; border-color: ${item.color || 'var(--border-color)'};">
+          <a href="contact.html" class="btn btn-secondary" style="padding: 0.35rem 0.85rem; font-size: 0.8rem; border-color: ${item.color || 'var(--border-color)'};">
             ${state.currentLang === "ur" ? "رابطہ کریں" : "Inquire"} &rarr;
           </a>
         </div>
@@ -515,6 +562,11 @@
       localStorage.setItem("pak_igniters_inquiries", JSON.stringify(existingLogs));
     } catch(err) {}
 
+    const waSummary = encodeURIComponent(
+      "Assalam-o-Alaikum PAK IGNITERS! (" + enquiryType.toUpperCase() + ")\nName: " + name + "\nEmail: " + email + "\nPhone: " + phone + "\nTopic: " + subject + "\nMessage: " + message
+    );
+    const waLinkHtml = "<div style='margin-top:0.65rem;'><a href='https://wa.me/923082481481?text=" + waSummary + "' target='_blank' rel='noopener noreferrer' style='display:inline-block;padding:0.45rem 0.95rem;background:#25D366;color:#FFFFFF;border-radius:999px;font-size:0.82rem;font-weight:700;text-decoration:none;'>💬 Send via WhatsApp Instantly &rarr;</a></div>";
+
     fetch("https://formsubmit.co/ajax/info.pakigniters@gmail.com", {
       method: "POST",
       headers: {
@@ -524,20 +576,24 @@
       body: JSON.stringify(inquiryPayload)
     })
     .then(function(response) {
-      if (statusBox) {
-        statusBox.style.display = "block";
-        statusBox.style.color = "#24B47E";
-        statusBox.innerHTML = "<strong>" + (isUrdu ? "آپ کی انکوائری کامیابی سے ارسال کر دی گئی ہے!" : "✓ Inquiry Sent Successfully!") + "</strong><br><span style='font-size: 0.85rem; color: #CBD5E1;'>" + (isUrdu ? "ہماری ٹیم جلد آپ کی فراہم کردہ تفصیلات پر رابطہ کرے گی۔ شکریہ!" : "Thank you for reaching out! Our team will contact you shortly.") + "</span>";
-      }
-      if (contactForm) contactForm.reset();
+      return response.json().catch(function() { return { success: response.ok }; }).then(function(resData) {
+        if (!response.ok || resData.success === "false" || resData.success === false) {
+          throw new Error("FormSubmit delivery failed");
+        }
+        if (statusBox) {
+          statusBox.style.display = "block";
+          statusBox.style.color = "#15803D";
+          statusBox.innerHTML = "<strong>" + (isUrdu ? "آپ کی انکوائری کامیابی سے ارسال کر دی گئی ہے!" : "✓ Inquiry Sent Successfully!") + "</strong><br><span style='font-size: 0.85rem; color: #475569;'>" + (isUrdu ? "ہماری ٹیم جلد آپ کی فراہم کردہ تفصیلات پر رابطہ کرے گی۔ شکریہ!" : "Thank you for reaching out! Our team will contact you shortly.") + "</span>" + waLinkHtml;
+        }
+        if (contactForm) contactForm.reset();
+      });
     })
     .catch(function() {
       if (statusBox) {
         statusBox.style.display = "block";
-        statusBox.style.color = "#24B47E";
-        statusBox.innerHTML = "<strong>" + (isUrdu ? "آپ کا پیغام محفوظ کر لیا گیا ہے!" : "✓ Inquiry Captured Successfully!") + "</strong><br><span style='font-size: 0.85rem; color: #CBD5E1;'>" + (isUrdu ? "آپ کا پیغام ہماری ٹیم تک پہنچانے کے لیے لاگ کر لیا گیا ہے۔" : "Your inquiry has been logged for our administrative team.") + "</span>";
+        statusBox.style.color = "#0B2240";
+        statusBox.innerHTML = "<strong>" + (isUrdu ? "آپ کی تفصیلات محفوظ کر لی گئی ہیں — واٹس ایپ پر فوری بھیجیں:" : "✓ Inquiry Saved! Send Instantly on WhatsApp:") + "</strong><br><span style='font-size: 0.85rem; color: #475569;'>" + (isUrdu ? "فوری جواب کے لیے نیچے واٹس ایپ بٹن پر کلک کریں۔" : "Click below to open your inquiry directly in WhatsApp with our team.") + "</span>" + waLinkHtml;
       }
-      if (contactForm) contactForm.reset();
     })
     .finally(function() {
       if (submitBtn) {
