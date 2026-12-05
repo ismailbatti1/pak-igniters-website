@@ -128,7 +128,7 @@ html[dir="rtl"] .brand-tagline {
 html[dir="rtl"] .hero-banner {
   background-image:
     linear-gradient(270deg, #FFFFFF 0%, #FFFFFF 36%, rgba(255, 255, 255, 0.92) 48%, rgba(255, 255, 255, 0.35) 64%, rgba(255, 255, 255, 0) 80%),
-    url('../assets/images/hero-pakistan.jpg');
+    url('../images/hero-pakistan.jpg');
   background-position: left center;
 }
 
@@ -657,7 +657,7 @@ html[dir="rtl"] .chat-window {
   background-color: #FFFFFF;
   background-image:
     linear-gradient(90deg, #FFFFFF 0%, #FFFFFF 36%, rgba(255, 255, 255, 0.92) 48%, rgba(255, 255, 255, 0.35) 64%, rgba(255, 255, 255, 0) 80%),
-    url('../assets/images/hero-pakistan.jpg');
+    url('../images/hero-pakistan.jpg');
   background-repeat: no-repeat;
   background-position: right center;
   background-size: cover;
@@ -2198,7 +2198,7 @@ html[dir="rtl"] .chat-window {
     padding: 2.5rem 0 2.75rem 0;
     background-image:
       linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.9) 55%, rgba(255, 255, 255, 0.75) 100%),
-      url('../assets/images/hero-pakistan.jpg');
+      url('../images/hero-pakistan.jpg');
     background-position: center bottom;
   }
 
