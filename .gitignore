@@ -29,3 +29,4 @@ Thumbs.db
 assets/briefs/
 package.json
 package-lock.json
+.env*

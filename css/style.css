@@ -629,6 +629,33 @@ html[dir="rtl"] .chat-window {
   fill: var(--color-brand-cyan-dark);
 }
 
+.ai-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: linear-gradient(135deg, #0B2240 0%, #0FA3E0 100%);
+  border: 1px solid rgba(15, 163, 224, 0.35);
+  color: #FFFFFF;
+  padding: 0.42rem 0.78rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 4px 12px rgba(15, 163, 224, 0.22);
+}
+
+.ai-nav-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(15, 163, 224, 0.35);
+}
+
+.ai-nav-btn svg {
+  width: 15px;
+  height: 15px;
+  fill: currentColor;
+}
+
 .mobile-drawer-cta {
   display: none;
 }
@@ -2276,7 +2303,8 @@ html[dir="rtl"] .chat-window {
     gap: 0.45rem;
   }
 
-  .lang-toggle-btn {
+  .lang-toggle-btn,
+  .ai-nav-btn {
     padding: 0.34rem 0.6rem;
     font-size: 0.76rem;
   }

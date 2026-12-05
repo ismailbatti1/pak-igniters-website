@@ -52,10 +52,19 @@
   ];
 
   // DOM Elements
-  let chatTriggerBtn, chatWindow, chatCloseBtn, chatMessages, chatInput, chatSendBtn, chatSuggestions;
+  let chatTriggerBtn, navAiAssistantBtn, chatWindow, chatCloseBtn, chatMessages, chatInput, chatSendBtn, chatSuggestions;
+
+  function toggleChatWindow() {
+    if (!chatWindow) return;
+    chatWindow.classList.toggle("open");
+    if (chatWindow.classList.contains("open") && chatInput) {
+      chatInput.focus();
+    }
+  }
 
   function initChatbot() {
     chatTriggerBtn = document.getElementById("chatTriggerBtn");
+    navAiAssistantBtn = document.getElementById("navAiAssistantBtn");
     chatWindow = document.getElementById("chatWindow");
     chatCloseBtn = document.getElementById("chatCloseBtn");
     chatMessages = document.getElementById("chatMessages");
@@ -66,12 +75,10 @@
     if (!chatTriggerBtn || !chatWindow) return;
 
     // Toggle Window
-    chatTriggerBtn.addEventListener("click", () => {
-      chatWindow.classList.toggle("open");
-      if (chatWindow.classList.contains("open")) {
-        chatInput.focus();
-      }
-    });
+    chatTriggerBtn.addEventListener("click", toggleChatWindow);
+    if (navAiAssistantBtn) {
+      navAiAssistantBtn.addEventListener("click", toggleChatWindow);
+    }
 
     chatCloseBtn.addEventListener("click", () => {
       chatWindow.classList.remove("open");
