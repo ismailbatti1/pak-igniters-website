@@ -1,0 +1,544 @@
+{
+  "content": [
+    {
+      "id": "de702a2",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "gradient",
+        "background_color": "#F0F7FC",
+        "background_color_b": "#FFF9EC",
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": 135
+        },
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "#E2E8F0",
+        "padding": {
+          "unit": "px",
+          "top": "55",
+          "right": "20",
+          "bottom": "45",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "7850668",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "d43e87f",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "RESOURCES & TOOLKITS",
+                "align": "center",
+                "header_size": "h6",
+                "title_color": "#0082BA",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2
+                }
+              }
+            },
+            {
+              "id": "cb9e879",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Digital Products & Practical Resources",
+                "align": "center",
+                "header_size": "h1",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "900"
+              }
+            },
+            {
+              "id": "c24a2cf",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"text-align:center;color:#475569;font-size:17px;max-width:740px;margin:0 auto;\">Ready-to-use digital assets, playbooks, and templates to accelerate your digital growth.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28039e2",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F6F9FC",
+        "padding": {
+          "unit": "px",
+          "top": "50",
+          "right": "20",
+          "bottom": "55",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "9157e31",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": 25,
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "4",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": false
+            },
+            "border_color": "#0FA3E0",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "5667be6",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "PLAYBOOK",
+                "header_size": "h6",
+                "title_color": "#0FA3E0",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "46d946f",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Marketing Strategy Playbook",
+                "header_size": "h3",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 21
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "1f96b15",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#475569;\">Standard operating framework for multi-channel campaign planning, budgeting, and performance tracking.</p>"
+              }
+            },
+            {
+              "id": "bb69542",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Request Access →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/",
+                  "is_external": false
+                },
+                "background_color": "#0FA3E0",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "f61e0fc",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": 25,
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "4",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": false
+            },
+            "border_color": "#179C52",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "cc1dad2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "CHECKLISTS",
+                "header_size": "h6",
+                "title_color": "#179C52",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "a67e3de",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "E-Commerce Launch SOPs",
+                "header_size": "h3",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 21
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "e8d4afb",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#475569;\">Comprehensive checklist and process documentation for store setup, listing checks, and supplier verification.</p>"
+              }
+            },
+            {
+              "id": "521e57a",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Request Access →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/",
+                  "is_external": false
+                },
+                "background_color": "#179C52",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "6611984",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": 25,
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "4",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": false
+            },
+            "border_color": "#7146D6",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "33833a5",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "TEMPLATES",
+                "header_size": "h6",
+                "title_color": "#7146D6",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "129e8eb",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Web & Brand UI Kit",
+                "header_size": "h3",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 21
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "137ae98",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#475569;\">Modern landing page layouts, corporate brand identity templates, and social media creative kits.</p>"
+              }
+            },
+            {
+              "id": "f17f769",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Request Access →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/",
+                  "is_external": false
+                },
+                "background_color": "#7146D6",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "0f81e3d",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 25,
+            "_inline_size": 25,
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "4",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": false
+            },
+            "border_color": "#D99118",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "5cd4cbb",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "AI PROMPTS",
+                "header_size": "h6",
+                "title_color": "#D99118",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "0a19ba3",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "AI Productivity Prompt Pack",
+                "header_size": "h3",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 21
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "2395011",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#475569;\">Curated prompt library for copywriting, ad creatives, workflow automation, and business research.</p>"
+              }
+            },
+            {
+              "id": "049034c",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Request Access →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/",
+                  "is_external": false
+                },
+                "background_color": "#D99118",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  },
+  "version": "0.4",
+  "title": "PAK IGNITERS – Digital Products (Editable)",
+  "type": "page"
+}

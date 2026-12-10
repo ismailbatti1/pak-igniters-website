@@ -1,0 +1,498 @@
+{
+  "content": [
+    {
+      "id": "c9de389",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "gradient",
+        "background_color": "#F0F7FC",
+        "background_color_b": "#FFF9EC",
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": 135
+        },
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "#E2E8F0",
+        "padding": {
+          "unit": "px",
+          "top": "55",
+          "right": "20",
+          "bottom": "45",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "b8ecae6",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "438e17d",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "ACADEMY • SKILL DEVELOPMENT",
+                "align": "center",
+                "header_size": "h6",
+                "title_color": "#0082BA",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2
+                }
+              }
+            },
+            {
+              "id": "4380aa8",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Professional Courses & Training Programs",
+                "align": "center",
+                "header_size": "h1",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "900"
+              }
+            },
+            {
+              "id": "b2568f9",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"text-align:center;color:#475569;font-size:17px;max-width:740px;margin:0 auto;\">Curriculum designed for real practical competence, guided by experienced practitioners.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "686f6f7",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "50",
+          "right": "20",
+          "bottom": "20",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "31c0f7e",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_color": "#F6F9FC",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "22",
+              "bottom": "24",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "5d35508",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image": {
+                  "url": "https://pakigniters.com/wp-content/themes/pak-igniters-theme/assets/images/program-marketing.jpg",
+                  "id": ""
+                }
+              }
+            },
+            {
+              "id": "f4a5626",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Digital Marketing & Meta Ads",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "1e9074d",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#475569;\">8 Weeks • Beginner to Advanced — Performance ads, campaign structuring, pixel tracking, and client reporting.</p>"
+              }
+            },
+            {
+              "id": "e274994",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Apply for Admission →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/"
+                },
+                "background_color": "#0FA3E0",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "62dbe5b",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_color": "#F6F9FC",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "22",
+              "bottom": "24",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "a272d8c",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image": {
+                  "url": "https://pakigniters.com/wp-content/themes/pak-igniters-theme/assets/images/program-ecommerce.jpg",
+                  "id": ""
+                }
+              }
+            },
+            {
+              "id": "29ae35a",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "E-Commerce (Shopify & Local)",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "32550bb",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#475569;\">4-6 Weeks • Intermediate — Hands-on store launching, sourcing fundamentals, marketplace operations, and order management.</p>"
+              }
+            },
+            {
+              "id": "53c4686",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Apply for Admission →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/"
+                },
+                "background_color": "#179C52",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c6f656d",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "10",
+          "right": "20",
+          "bottom": "55",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "263d28f",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_color": "#F6F9FC",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "22",
+              "bottom": "24",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "4ab0590",
+              "elType": "widget",
+              "widgetType": "image",
+              "isInner": false,
+              "settings": {
+                "image": {
+                  "url": "https://pakigniters.com/wp-content/themes/pak-igniters-theme/assets/images/program-webdev.jpg",
+                  "id": ""
+                }
+              }
+            },
+            {
+              "id": "e531329",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Web Development & WordPress",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "c370d9d",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#475569;\">8-10 Weeks • Beginner to Advanced — Designing responsive modern websites, theme configuration, security, and live deployment.</p>"
+              }
+            },
+            {
+              "id": "ce3d1d4",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Apply for Admission →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/"
+                },
+                "background_color": "#7146D6",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "fe45a1e",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "4",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": false
+            },
+            "border_color": "#D99118",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "7b73f18",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "UPCOMING COHORT",
+                "header_size": "h6",
+                "title_color": "#D99118",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "2bf9b6c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "AI Tools for Productivity & Content",
+                "header_size": "h3",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 21
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "363fc74",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#475569;\">Practical prompt engineering, automated workflows, and generative AI tools for professional workplace efficiency and content scaling.</p>"
+              }
+            },
+            {
+              "id": "3b08253",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Inquire →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/",
+                  "is_external": false
+                },
+                "background_color": "#D99118",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  },
+  "version": "0.4",
+  "title": "PAK IGNITERS – Programs & Courses (Editable)",
+  "type": "page"
+}

@@ -1,0 +1,242 @@
+{
+  "content": [
+    {
+      "id": "9713507",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "gradient",
+        "background_color": "#F0F7FC",
+        "background_color_b": "#FFF9EC",
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": 135
+        },
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "#E2E8F0",
+        "padding": {
+          "unit": "px",
+          "top": "55",
+          "right": "20",
+          "bottom": "45",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "63c4254",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "0d66c01",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "LEGAL & COMPLIANCE",
+                "align": "center",
+                "header_size": "h6",
+                "title_color": "#0082BA",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2
+                }
+              }
+            },
+            {
+              "id": "adbd149",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Privacy Policy",
+                "align": "center",
+                "header_size": "h1",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "900"
+              }
+            },
+            {
+              "id": "de118e9",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"text-align:center;color:#475569;font-size:17px;max-width:740px;margin:0 auto;\">Last updated: 2026 • PAK IGNITERS Master Brand</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f6c8ef",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "45",
+          "right": "20",
+          "bottom": "55",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "9153bf3",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100,
+            "background_background": "classic",
+            "background_color": "#F6F9FC",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+            },
+            "border_color": "#E2E8F0",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "32",
+              "right": "32",
+              "bottom": "32",
+              "left": "32",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "816a3d8",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "1. Information We Collect",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "4ad0f68",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\">When you submit an inquiry, request a course admission, or contact us through our website, we may collect your name, email address, phone/WhatsApp number, and details about your requirements.</p>"
+              }
+            },
+            {
+              "id": "3c22134",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "2. How We Use Your Information",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "fc68ed8",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\">We use your information solely to respond to quotes, admissions inquiries, project milestones, and support updates.</p>"
+              }
+            },
+            {
+              "id": "5e520e3",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "3. Data Protection & Confidentiality",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "e327858",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\">We maintain strict organizational and technical measures to safeguard your personal data. We never sell, rent, or trade your personal information to third parties.</p>"
+              }
+            },
+            {
+              "id": "700dda0",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "4. Contact Regarding Privacy",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "dc41370",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\"><strong>Email:</strong> info.pakigniters@gmail.com<br><strong>WhatsApp:</strong> <a href=\"https://wa.me/923082481481\" target=\"_blank\">+92 308 2 481 481</a></p>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  },
+  "version": "0.4",
+  "title": "PAK IGNITERS – Privacy Policy (Editable)",
+  "type": "page"
+}

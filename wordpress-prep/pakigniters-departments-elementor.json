@@ -1,0 +1,774 @@
+{
+  "content": [
+    {
+      "id": "cf1bc81",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "gradient",
+        "background_color": "#F0F7FC",
+        "background_color_b": "#FFF9EC",
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": 135
+        },
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "#E2E8F0",
+        "padding": {
+          "unit": "px",
+          "top": "55",
+          "right": "20",
+          "bottom": "45",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "fa4d66c",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "1ab2318",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "STRUCTURE & EXCELLENCE",
+                "align": "center",
+                "header_size": "h6",
+                "title_color": "#0082BA",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2
+                }
+              }
+            },
+            {
+              "id": "d8748d4",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Our Six Specialized Departments",
+                "align": "center",
+                "header_size": "h1",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "900"
+              }
+            },
+            {
+              "id": "a410823",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"text-align:center;color:#475569;font-size:17px;max-width:740px;margin:0 auto;\">Every department operates with dedicated specialists while remaining united under the PAK IGNITERS master brand standards.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "892627c",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F6F9FC",
+        "padding": {
+          "unit": "px",
+          "top": "45",
+          "right": "20",
+          "bottom": "20",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "5e6e9c9",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 33,
+            "_inline_size": 33,
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "4",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": false
+            },
+            "border_color": "#0098D4",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "22514d7",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "DEPT 01 • DIGITAL MARKETING",
+                "header_size": "h6",
+                "title_color": "#0098D4",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "0296dd3",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Pak Igniters Digital",
+                "header_size": "h3",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 21
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "d17a125",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\"><em>\"Your Business. Our Digital Growth.\"</em></p><ul style=\"color:#475569;padding-left:18px;\"><li>Social media strategy &amp; management</li><li>Meta &amp; paid ads campaigns</li><li>SEO &amp; content optimization</li><li>Lead &amp; conversion funnels</li></ul>"
+              }
+            },
+            {
+              "id": "e9647b3",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Inquire →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/",
+                  "is_external": false
+                },
+                "background_color": "#0098D4",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "7ec02f7",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 33,
+            "_inline_size": 33,
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "4",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": false
+            },
+            "border_color": "#179C52",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "da72d18",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "DEPT 02 • E-COMMERCE",
+                "header_size": "h6",
+                "title_color": "#179C52",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "a69d960",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Pak Igniters Commerce",
+                "header_size": "h3",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 21
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "a72da25",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\"><em>\"Turn Online Stores into Growing Businesses.\"</em></p><ul style=\"color:#475569;padding-left:18px;\"><li>Amazon, eBay, Etsy marketplace ops</li><li>Shopify &amp; WooCommerce stores</li><li>Product research &amp; catalog SEO</li><li>Account health monitoring</li></ul>"
+              }
+            },
+            {
+              "id": "e26d9b8",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Inquire →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/",
+                  "is_external": false
+                },
+                "background_color": "#179C52",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "8210f79",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 33,
+            "_inline_size": 33,
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "4",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": false
+            },
+            "border_color": "#7146D6",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "585767b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "DEPT 03 • WEB & CREATIVE",
+                "header_size": "h6",
+                "title_color": "#7146D6",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "a82e9a8",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Pak Igniters Web Studio",
+                "header_size": "h3",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 21
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "1cf80c1",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\"><em>\"Design. Develop. Deliver.\"</em></p><ul style=\"color:#475569;padding-left:18px;\"><li>Brand identity &amp; graphic design</li><li>Corporate websites &amp; landing pages</li><li>WordPress &amp; custom web builds</li><li>UI/UX &amp; video motion graphics</li></ul>"
+              }
+            },
+            {
+              "id": "f9868c7",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Inquire →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/",
+                  "is_external": false
+                },
+                "background_color": "#7146D6",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "87fef91",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F6F9FC",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "20",
+          "bottom": "55",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "9d56008",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 33,
+            "_inline_size": 33,
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "4",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": false
+            },
+            "border_color": "#D99118",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "da08809",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "DEPT 04 • ACADEMY",
+                "header_size": "h6",
+                "title_color": "#D99118",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "d81cda0",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Pak Igniters Academy",
+                "header_size": "h3",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 21
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "04d973f",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\"><em>\"Learn Skills. Build Your Future.\"</em></p><ul style=\"color:#475569;padding-left:18px;\"><li>Graphic design &amp; creative tools</li><li>Digital marketing &amp; Meta ads</li><li>Web development &amp; WordPress</li><li>AI productivity &amp; freelancing</li></ul>"
+              }
+            },
+            {
+              "id": "e8a9df1",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Inquire →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/",
+                  "is_external": false
+                },
+                "background_color": "#D99118",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "bc156c4",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 33,
+            "_inline_size": 33,
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "4",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": false
+            },
+            "border_color": "#D85E2B",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "ea547a2",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "DEPT 05 • LEADERSHIP",
+                "header_size": "h6",
+                "title_color": "#D85E2B",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "05feeac",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Pak Igniters Leadership",
+                "header_size": "h3",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 21
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "1517863",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\"><em>\"Empowering Those Who Shape the Future.\"</em></p><ul style=\"color:#475569;padding-left:18px;\"><li>Teacher development &amp; pedagogy</li><li>AI tools for active classrooms</li><li>Positive parenting workshops</li><li>Executive leadership &amp; speaking</li></ul>"
+              }
+            },
+            {
+              "id": "c16b43c",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Inquire →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/",
+                  "is_external": false
+                },
+                "background_color": "#D85E2B",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "d02e00f",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 33,
+            "_inline_size": 33,
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "4",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": false
+            },
+            "border_color": "#2C73C9",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "8dd5e57",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "DEPT 06 • BUSINESS SOLUTIONS",
+                "header_size": "h6",
+                "title_color": "#2C73C9",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "b58396b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Pak Igniters Business Solutions",
+                "header_size": "h3",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 21
+                },
+                "typography_font_weight": "800"
+              }
+            },
+            {
+              "id": "80f4826",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\"><em>\"Smarter Systems. Better Business.\"</em></p><ul style=\"color:#475569;padding-left:18px;\"><li>Business digitization &amp; SOPs</li><li>CRM setup &amp; sales automation</li><li>WhatsApp API &amp; chat funnels</li><li>No-code &amp; AI workflow systems</li></ul>"
+              }
+            },
+            {
+              "id": "2e1642d",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Inquire →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/",
+                  "is_external": false
+                },
+                "background_color": "#2C73C9",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  },
+  "version": "0.4",
+  "title": "PAK IGNITERS – Our Departments (Editable)",
+  "type": "page"
+}
