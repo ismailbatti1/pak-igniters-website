@@ -1,0 +1,567 @@
+{
+  "content": [
+    {
+      "id": "d7d165c",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "gradient",
+        "background_color": "#F1ECFD",
+        "background_color_b": "#FFFFFF",
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": 135
+        },
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "#E2E8F0",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "50",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "3b80613",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "4493126",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "PAK IGNITERS DEPARTMENT • WEB DEVELOPMENT & CREATIVE",
+                "align": "center",
+                "header_size": "h6",
+                "title_color": "#7146D6",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2
+                }
+              }
+            },
+            {
+              "id": "26453de",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Pak Igniters Web Studio",
+                "align": "center",
+                "header_size": "h1",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "typography_font_weight": "900"
+              }
+            },
+            {
+              "id": "ad3a4ab",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"text-align:center;font-style:italic;font-weight:700;color:#7146D6;font-size:17px;\">\"Design. Develop. Deliver.\"</p><p style=\"text-align:center;color:#475569;font-size:16px;max-width:740px;margin:0 auto;\">Creative and technology studio that turns business ideas into professional digital experiences combining visual design, fast modern web builds, and multimedia production.</p>"
+              }
+            },
+            {
+              "id": "fc2b24b",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Inquire for This Department →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/"
+                },
+                "align": "center",
+                "background_color": "#7146D6",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b313928",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "50",
+          "right": "20",
+          "bottom": "15",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "9e9f037",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "8794f3c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "What We Deliver",
+                "align": "center",
+                "header_size": "h2",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 30
+                },
+                "typography_font_weight": "800"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3dbc523",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "10",
+          "right": "20",
+          "bottom": "15",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "4a9b411",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_color": "#F1ECFD",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "8617b4d",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Brand Identity & Graphic Design",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "37543a5",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\">Logos, brand guidelines, social media kits, pitch decks, and cohesive corporate visual systems.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "893fcff",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_color": "#F1ECFD",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "8cce6a9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Corporate Websites & Landing Pages",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "fc45a8e",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\">Responsive, fast-loading business portals and conversion landing pages tailored for desktop and mobile.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73090f7",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "20",
+          "bottom": "50",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "80d7662",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_color": "#F1ECFD",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "f8fee55",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "WordPress, Shopify & Custom Web",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "20c5a9e",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\">Clean WordPress/Elementor builds, custom themes, WooCommerce integrations, and modern web applications.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "b7f467e",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_color": "#F1ECFD",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "da05fac",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "UI/UX Design & Motion Video",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "92c47b3",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\">User-centered wireframing, interactive prototypes, and short-form promotional video editing.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ba7bb6",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F6F9FC",
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "20",
+          "bottom": "50",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "7f4b4e1",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 55,
+            "_inline_size": 55,
+            "background_background": "classic",
+            "background_color": "#0B2240",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "28",
+              "right": "26",
+              "bottom": "28",
+              "left": "26",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "b07fef9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Department Lead: Mr. Hamza",
+                "header_size": "h3",
+                "title_color": "#FFFFFF"
+              }
+            },
+            {
+              "id": "106bff5",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#CBD5E1;\">Ready to get started with Pak Igniters Web Studio? Speak directly with our team for a custom plan or consultation.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "eead6c4",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 45,
+            "_inline_size": 45,
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+            },
+            "border_color": "#E2E8F0",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "28",
+              "right": "26",
+              "bottom": "28",
+              "left": "26",
+              "isLinked": false
+            },
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "d554e59",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "💬 Chat on WhatsApp (+92 308 2 481 481)",
+                "link": {
+                  "url": "https://wa.me/923082481481",
+                  "is_external": true
+                },
+                "align": "center",
+                "background_color": "#25D366",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            },
+            {
+              "id": "82725cd",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "← All Departments",
+                "link": {
+                  "url": "https://pakigniters.com/departments/"
+                },
+                "align": "center",
+                "background_color": "#0B2240",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  },
+  "version": "0.4",
+  "title": "PAK IGNITERS – Dept: Web Studio (Editable)",
+  "type": "page"
+}

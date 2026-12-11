@@ -1,0 +1,567 @@
+{
+  "content": [
+    {
+      "id": "91b4932",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "gradient",
+        "background_color": "#E7F7FD",
+        "background_color_b": "#FFFFFF",
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": 135
+        },
+        "border_border": "solid",
+        "border_width": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "1",
+          "left": "0",
+          "isLinked": false
+        },
+        "border_color": "#E2E8F0",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "20",
+          "bottom": "50",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "e583cd7",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "494c635",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "PAK IGNITERS DEPARTMENT • DIGITAL MARKETING & GROWTH",
+                "align": "center",
+                "header_size": "h6",
+                "title_color": "#0098D4",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "800",
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": 2
+                }
+              }
+            },
+            {
+              "id": "cbd28df",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Pak Igniters Digital",
+                "align": "center",
+                "header_size": "h1",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "typography_font_weight": "900"
+              }
+            },
+            {
+              "id": "1375780",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"text-align:center;font-style:italic;font-weight:700;color:#0098D4;font-size:17px;\">\"Your Business. Our Digital Growth.\"</p><p style=\"text-align:center;color:#475569;font-size:16px;max-width:740px;margin:0 auto;\">Performance-minded digital growth partner for businesses. We plan and execute digital marketing campaigns that improve visibility, engagement, qualified enquiries, and measurable commercial outcomes.</p>"
+              }
+            },
+            {
+              "id": "08f0a8e",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "Inquire for This Department →",
+                "link": {
+                  "url": "https://pakigniters.com/contact/"
+                },
+                "align": "center",
+                "background_color": "#0098D4",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc49f7d",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "50",
+          "right": "20",
+          "bottom": "15",
+          "left": "20",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "7f8bd67",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": 100
+          },
+          "elements": [
+            {
+              "id": "2553374",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "What We Deliver",
+                "align": "center",
+                "header_size": "h2",
+                "title_color": "#0B2240",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 30
+                },
+                "typography_font_weight": "800"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae783ae",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "10",
+          "right": "20",
+          "bottom": "15",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "c57778c",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_color": "#E7F7FD",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "3d054c6",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Social Media Strategy & Management",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "f5351c2",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\">Consistent content calendars, brand storytelling, community management, and audience growth across Meta, Instagram, and LinkedIn.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "2a941f3",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_color": "#E7F7FD",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "67d7266",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Meta & Paid Advertising Campaigns",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "f079fc1",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\">Targeted lead-generation and conversion ad campaigns with pixel tracking, A/B creative testing, and ROI optimization.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d001444",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "20",
+          "bottom": "50",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "54ac336",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_color": "#E7F7FD",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "6f90b39",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "SEO & Content Optimization",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "ded0c32",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\">On-page SEO, keyword strategy, search-friendly copywriting, and organic visibility improvements for long-term traffic.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "b75411f",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": 50,
+            "background_background": "classic",
+            "background_color": "#E7F7FD",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "26",
+              "right": "22",
+              "bottom": "26",
+              "left": "22",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "e06ec3c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Lead Funnels & Conversion Tracking",
+                "header_size": "h3",
+                "title_color": "#0B2240"
+              }
+            },
+            {
+              "id": "d4556a2",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#334155;\">High-converting landing page copy, WhatsApp lead routing, and clear monthly performance reporting.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "97af033",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F6F9FC",
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "20",
+          "bottom": "50",
+          "left": "20",
+          "isLinked": false
+        },
+        "gap": "extended"
+      },
+      "elements": [
+        {
+          "id": "96f16ba",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 55,
+            "_inline_size": 55,
+            "background_background": "classic",
+            "background_color": "#0B2240",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "28",
+              "right": "26",
+              "bottom": "28",
+              "left": "26",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "407fd80",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Department Lead: Mr. Saeed ul Hassan",
+                "header_size": "h3",
+                "title_color": "#FFFFFF"
+              }
+            },
+            {
+              "id": "90bde40",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p style=\"color:#CBD5E1;\">Ready to get started with Pak Igniters Digital? Speak directly with our team for a custom plan or consultation.</p>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "1db7aa5",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 45,
+            "_inline_size": 45,
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+            },
+            "border_color": "#E2E8F0",
+            "border_radius": {
+              "unit": "px",
+              "top": "14",
+              "right": "14",
+              "bottom": "14",
+              "left": "14",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "28",
+              "right": "26",
+              "bottom": "28",
+              "left": "26",
+              "isLinked": false
+            },
+            "content_position": "center"
+          },
+          "elements": [
+            {
+              "id": "f1d4bdd",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "💬 Chat on WhatsApp (+92 308 2 481 481)",
+                "link": {
+                  "url": "https://wa.me/923082481481",
+                  "is_external": true
+                },
+                "align": "center",
+                "background_color": "#25D366",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            },
+            {
+              "id": "3e1af10",
+              "elType": "widget",
+              "widgetType": "button",
+              "isInner": false,
+              "settings": {
+                "text": "← All Departments",
+                "link": {
+                  "url": "https://pakigniters.com/departments/"
+                },
+                "align": "center",
+                "background_color": "#0B2240",
+                "button_text_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "hide_title": "yes"
+  },
+  "version": "0.4",
+  "title": "PAK IGNITERS – Dept: Digital (Editable)",
+  "type": "page"
+}
